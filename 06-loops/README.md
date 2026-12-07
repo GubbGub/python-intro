@@ -94,6 +94,12 @@ Hint: `print(n, end=" ")` prints without moving to a new line.
 A `while` loop. You can't know ahead of time how many times they'll answer.
 </details>
 
+## Watch
+
+- **MIT 6.100L** (Ana Bell, MIT OpenCourseWare): [Lecture 3: Iteration](https://www.ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/6100l-lecture-3-multi_mp4/), [Lecture 4: Loops over Strings, Guess-and-Check, and Binary](https://www.ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/6100l-lecture-4-multi_mp4/)
+- **Harvard CS50P** (David Malan): [Lecture 2: Loops](https://cs50.harvard.edu/python/weeks/2/)
+- **CS50P shorts** (one topic each): [For Loops](https://cs50.harvard.edu/python/shorts/for_loops/), [While Loops](https://cs50.harvard.edu/python/shorts/while_loops/)
+
 ## Go deeper
 
 OpenStax, [*Introduction to Python Programming*](https://openstax.org/details/books/introduction-python-programming): §5.1 While loop, §5.2 For loop, §5.4 Break and continue.

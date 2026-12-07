@@ -68,6 +68,12 @@ Second number: 4
 `<class 'str'>`. `input()` always returns a string.
 </details>
 
+## Watch
+
+- **MIT 6.100L** (Ana Bell, MIT OpenCourseWare): [Lecture 1: Introduction to CS and Programming Using Python](https://www.ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/6100l-lecture-1-version-2_mp4/)
+- **Harvard CS50P** (David Malan): [Lecture 0: Functions, Variables](https://cs50.harvard.edu/python/weeks/0/)
+- **CS50P shorts** (one topic each): [Variables](https://cs50.harvard.edu/python/shorts/variables/)
+
 ## Go deeper
 
 OpenStax, [*Introduction to Python Programming*](https://openstax.org/details/books/introduction-python-programming): §2.2 Type conversion, §2.3 Mixed data types.

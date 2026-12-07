@@ -91,6 +91,12 @@ Hint: `max(counts, key=counts.get)` gives the key with the biggest value.
 When order matters or duplicates matter, like a log of runs in the order they happened. A set throws away both.
 </details>
 
+## Watch
+
+- **MIT 6.100L** (Ana Bell, MIT OpenCourseWare): [Lecture 14: Dictionaries](https://www.ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/6100l-lecture-14-multi_mp4/)
+- **Harvard CS50P** (David Malan): [Lecture 2: Loops](https://cs50.harvard.edu/python/weeks/2/)
+- **CS50P shorts** (one topic each): [Dictionaries](https://cs50.harvard.edu/python/shorts/dictionaries/), [Dictionary Methods](https://cs50.harvard.edu/python/shorts/dictionary_methods/)
+
 ## Go deeper
 
 OpenStax, [*Introduction to Python Programming*](https://openstax.org/details/books/introduction-python-programming): §10.1 Dictionary basics, §10.3 Dictionary operations, §10.4 Conditionals and looping in dictionaries.

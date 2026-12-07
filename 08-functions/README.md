@@ -92,6 +92,12 @@ Hint for `mile_pace`: split the pace into whole minutes and leftover seconds wit
 The **parameter** is the name in the `def` line (`width`). The **argument** is the actual value you pass in when you call it (`12`).
 </details>
 
+## Watch
+
+- **MIT 6.100L** (Ana Bell, MIT OpenCourseWare): [Lecture 7: Decomposition, Abstraction, and Functions](https://www.ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/6100l-lecture-7-multi_mp4/), [Lecture 8: Functions as Objects](https://www.ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/6100l-lecture-8-version-2_mp4/)
+- **Harvard CS50P** (David Malan): [Lecture 0: Functions, Variables](https://cs50.harvard.edu/python/weeks/0/)
+- **CS50P shorts** (one topic each): [Functions](https://cs50.harvard.edu/python/shorts/functions/), [Return Values](https://cs50.harvard.edu/python/shorts/return_values/), [Side Effects](https://cs50.harvard.edu/python/shorts/side_effects/)
+
 ## Go deeper
 
 OpenStax, [*Introduction to Python Programming*](https://openstax.org/details/books/introduction-python-programming): §6.1 Defining functions, §6.3 Variable scope, §6.4 Parameters, §6.5 Return values.

@@ -96,6 +96,12 @@ Runs over 5 mi: 2
 `round(value, 2)` keeps 2 digits after the decimal point. 29.9 ÷ 6 = 4.98333…, which rounds to 4.98.
 </details>
 
+## Watch
+
+- **MIT 6.100L** (Ana Bell, MIT OpenCourseWare): [Lecture 9: Lambda Functions, Tuples, and Lists](https://www.ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/6100l-lecture-9-version-2_mp4/), [Lecture 10: Lists and Mutability](https://www.ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/6100l-lecture-10-version-3_1_mp4/), [Lecture 11: Aliasing and Cloning](https://www.ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/6100l-lecture-11-version-2_mp4/)
+- **Harvard CS50P** (David Malan): [Lecture 2: Loops](https://cs50.harvard.edu/python/weeks/2/)
+- **CS50P shorts** (one topic each): [Lists](https://cs50.harvard.edu/python/shorts/lists/), [List Methods](https://cs50.harvard.edu/python/shorts/list_methods/), [Tuples](https://cs50.harvard.edu/python/shorts/tuples/)
+
 ## Go deeper
 
 OpenStax, [*Introduction to Python Programming*](https://openstax.org/details/books/introduction-python-programming): §3.4 List basics, §3.5 Tuple basics, §9.1 Modifying and iterating lists, §9.2 Sorting and reversing lists.

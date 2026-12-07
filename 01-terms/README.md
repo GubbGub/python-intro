@@ -55,6 +55,11 @@ Using the `math` module, find:
 A **module**: it's a single unit you import. A library like NumPy is a whole collection of modules.
 </details>
 
+## Watch
+
+- **MIT 6.100L** (Ana Bell, MIT OpenCourseWare): [Lecture 1: Introduction to CS and Programming Using Python](https://www.ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/6100l-lecture-1-version-2_mp4/)
+- **Harvard CS50P** (David Malan): [Lecture 4: Libraries](https://cs50.harvard.edu/python/weeks/4/)
+
 ## Go deeper
 
 OpenStax, [*Introduction to Python Programming*](https://openstax.org/details/books/introduction-python-programming): §2.1 The Python shell, §2.6 The math module, §2.7 Formatting code.

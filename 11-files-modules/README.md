@@ -82,6 +82,11 @@ It's erased. `"w"` starts the file from scratch. Use `"a"` to add to the end.
 They're strings like `"3.1\n"`. Convert each one first: `float(line)`. `float()` ignores the surrounding whitespace for you.
 </details>
 
+## Watch
+
+- **Harvard CS50P** (David Malan): [Lecture 6: File I/O](https://cs50.harvard.edu/python/weeks/6/), [Lecture 4: Libraries](https://cs50.harvard.edu/python/weeks/4/)
+- **CS50P shorts** (one topic each): [Reading and Writing Files](https://cs50.harvard.edu/python/shorts/reading_writing_files/), [Creating Modules and Packages](https://cs50.harvard.edu/python/shorts/creating_modules_packages/)
+
 ## Go deeper
 
 OpenStax, [*Introduction to Python Programming*](https://openstax.org/details/books/introduction-python-programming): §7.1 Module basics, §7.2 Importing names, §7.3 Top-level code, §14.1 Reading from files, §14.2 Writing to files.

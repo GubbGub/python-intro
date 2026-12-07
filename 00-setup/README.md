@@ -55,6 +55,11 @@ In `exercise.py`, print three lines: your name, the city you live in, and one th
 VS Code is where you **write** code. The interpreter is the program that **runs** it. You could write Python in Notepad and it would still run, because the interpreter is what matters.
 </details>
 
+## Watch
+
+- **MIT 6.100L** (Ana Bell, MIT OpenCourseWare): [Lecture 1: Introduction to CS and Programming Using Python](https://www.ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/6100l-lecture-1-version-2_mp4/)
+- **Harvard CS50P** (David Malan): [Lecture 0: Functions, Variables](https://cs50.harvard.edu/python/weeks/0/)
+
 ## Go deeper
 
 OpenStax, [*Introduction to Python Programming*](https://openstax.org/details/books/introduction-python-programming): §1.1 Background, §1.8 Why Python?

@@ -92,6 +92,12 @@ Got it: 3 miles.
 At the line **just before** it. A missing closing parenthesis or quote often only gets noticed on the next line.
 </details>
 
+## Watch
+
+- **MIT 6.100L** (Ana Bell, MIT OpenCourseWare): [Lecture 13: Exceptions and Assertions](https://www.ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/6100l-lecture-13-version-2_mp4/)
+- **Harvard CS50P** (David Malan): [Lecture 3: Exceptions](https://cs50.harvard.edu/python/weeks/3/)
+- **CS50P shorts** (one topic each): [Handling Exceptions](https://cs50.harvard.edu/python/shorts/handling_exceptions/), [Raising Exceptions](https://cs50.harvard.edu/python/shorts/raising_exceptions/), [Debugging](https://cs50.harvard.edu/python/shorts/debugging/)
+
 ## Go deeper
 
 OpenStax, [*Introduction to Python Programming*](https://openstax.org/details/books/introduction-python-programming): §14.4 Handling exceptions, §14.5 Raising exceptions.

@@ -105,6 +105,12 @@ Hint: `.split()` turns the name into a list of words; `[0]` gets the first one.
 Still `" hi "`. Strings are immutable, and `.strip()` returned a new string that you didn't store. You need `s = s.strip()`.
 </details>
 
+## Watch
+
+- **MIT 6.100L** (Ana Bell, MIT OpenCourseWare): [Lecture 2: Strings, Input/Output, and Branching](https://www.ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/6100l-lecture-2-multi-version-4_1_mp4/)
+- **Harvard CS50P** (David Malan): [Lecture 0: Functions, Variables](https://cs50.harvard.edu/python/weeks/0/)
+- **CS50P shorts** (one topic each): [String Methods](https://cs50.harvard.edu/python/shorts/string_methods/), [String Slicing](https://cs50.harvard.edu/python/shorts/string_slicing/)
+
 ## Go deeper
 
 OpenStax, [*Introduction to Python Programming*](https://openstax.org/details/books/introduction-python-programming): §1.4 String basics.

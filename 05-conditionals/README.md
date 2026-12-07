@@ -88,6 +88,12 @@ A score of 95 is also `>= 60`, so it would print `D` and skip every other branch
 It's a `SyntaxError`. `=` assigns a value and can't be used as a question. You meant `if x == 5:`.
 </details>
 
+## Watch
+
+- **MIT 6.100L** (Ana Bell, MIT OpenCourseWare): [Lecture 2: Strings, Input/Output, and Branching](https://www.ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/6100l-lecture-2-multi-version-4_1_mp4/)
+- **Harvard CS50P** (David Malan): [Lecture 1: Conditionals](https://cs50.harvard.edu/python/weeks/1/)
+- **CS50P shorts** (one topic each): [Conditionals](https://cs50.harvard.edu/python/shorts/conditionals/), [Boolean Expressions](https://cs50.harvard.edu/python/shorts/boolean_expressions/)
+
 ## Go deeper
 
 OpenStax, [*Introduction to Python Programming*](https://openstax.org/details/books/introduction-python-programming): §4.1 Boolean values, §4.2 If-else statements, §4.3 Boolean operations, §4.5 Chained decisions.

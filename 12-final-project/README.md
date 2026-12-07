@@ -101,6 +101,13 @@ A finished session shouldn't change, and a tuple can't be changed by accident. T
 Appending only adds the new line, so it's faster, and you can't lose old sessions if the program crashes halfway through a write.
 </details>
 
+## Watch
+
+- **Harvard CS50P** (David Malan): [Lecture 6: File I/O](https://cs50.harvard.edu/python/weeks/6/)
+- **CS50P shorts** (one topic each): [Reading and Writing CSVs](https://cs50.harvard.edu/python/shorts/reading_and_writing_csvs/)
+
+**Where to go next.** Finished the course? Keep going with CS50P's later lectures ([Unit Tests](https://cs50.harvard.edu/python/weeks/5/), [Regular Expressions](https://cs50.harvard.edu/python/weeks/7/), [Object-Oriented Programming](https://cs50.harvard.edu/python/weeks/8/)), then MIT 6.100L lectures 15–26: recursion, classes, and how to measure how fast a program is. Start with [Lecture 15: Recursion](https://www.ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/6100l-lecture-15-version-2_mp4/).
+
 ## Go deeper
 
 OpenStax, [*Introduction to Python Programming*](https://openstax.org/details/books/introduction-python-programming): §14.3 Files in different locations and working with CSV files, §10.4 Conditionals and looping in dictionaries, §6.5 Return values.

@@ -30,6 +30,15 @@ Every lesson follows one rule: **one idea, one example, one exercise.** Read the
 
 **[Introduction to Python Programming](https://openstax.org/details/books/introduction-python-programming)** from OpenStax is free and open, and it's the textbook my dual-enrollment Python course was taught from. It goes deeper than these lessons, and its built-in code runner lets you practice in the browser. Each lesson here ends with the matching sections to read.
 
+## Video lectures
+
+Every lesson has a **Watch** section linking the matching lectures from two free university courses:
+
+- **[MIT 6.100L: Introduction to CS and Programming using Python](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/)** (Fall 2022, MIT OpenCourseWare). MIT's own intro course, taught by Ana Bell for students with little or no programming experience.
+- **[Harvard CS50P: Introduction to Programming with Python](https://cs50.harvard.edu/python/)** (David Malan). Its lectures follow almost the same order as this course, and its short videos each cover a single topic.
+
+Watch them before a lesson to get the big picture, or after it to see the same idea taught a second way.
+
 ## How to use this
 
 1. Do [Lesson 0](00-setup/) to install Python and VS Code.

@@ -180,6 +180,7 @@ details[open] > summary .chev { transform: rotate(90deg); }
 .book .k { font-size: 13px; color: var(--ink-3); }
 .book h3 { margin: 2px 0 4px; font-size: 18px; }
 .book p { margin: 0; font-size: 14.5px; color: var(--ink-2); }
+.book.sep { border-top: 1px solid var(--sep); }
 
 footer { padding-block: 56px 48px; font-size: 13.5px; color: var(--ink-3); }
 footer p { margin: 0 0 4px; }
@@ -217,7 +218,7 @@ footer p { margin: 0 0 4px; }
     </div>
 
     <nav class="jump" aria-label="Sections">
-      <div class="wrap"><a href="#lessons">Lessons</a><a href="#start">How to use it</a><a href="#textbook">Textbook</a></div>
+      <div class="wrap"><a href="#lessons">Lessons</a><a href="#start">How to use it</a><a href="#lectures">Lectures</a><a href="#textbook">Textbook</a></div>
     </nav>
 
     <div class="wrap">
@@ -236,6 +237,29 @@ footer p { margin: 0 0 4px; }
           <li><span>For each lesson: read it here, run <code>example.py</code>, write your answer in <code>exercise.py</code>, and only then compare with <code>solution.py</code>.</span></li>
           <li><span>Run a file from the VS Code terminal with <code>python 02-strings/example.py</code> (on Windows, <code>py</code> works too). For lessons 11 and 12, <code>cd</code> into the lesson folder first.</span></li>
         </ol>
+      </section>
+
+      <section id="lectures">
+        <h2>Lectures</h2>
+        <p class="sub">Two free university courses that line up with these lessons. Every lesson's <b>Watch</b> section links the matching videos.</p>
+        <div class="group">
+          <div class="book">
+            <div>
+              <span class="k">MIT OpenCourseWare · Fall 2022 · free</span>
+              <h3>6.100L: Introduction to CS and Programming using Python</h3>
+              <p>MIT's own intro course, taught by Dr. Ana Bell for students with little or no programming experience.</p>
+            </div>
+            <a class="btn primary" href="https://www.ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/video_galleries/lecture-videos/" target="_blank" rel="noopener noreferrer">Watch</a>
+          </div>
+          <div class="book sep">
+            <div>
+              <span class="k">Harvard · David Malan · free</span>
+              <h3>CS50P: Introduction to Programming with Python</h3>
+              <p>Lectures in almost the same order as this course, plus short videos on single topics.</p>
+            </div>
+            <a class="btn primary" href="https://cs50.harvard.edu/python/" target="_blank" rel="noopener noreferrer">Watch</a>
+          </div>
+        </div>
       </section>
 
       <section id="textbook">
