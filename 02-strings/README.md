@@ -75,6 +75,7 @@ print(f"Rounded: {score:.0f}")      # Rounded: 96
 ## Exercise: name tidier
 
 Ask the user for their full name. Assume they type it messily, like `   ada   LOVELACE  `. Then print:
+
 1. the name cleaned up in Title Case
 2. their initials
 3. how many characters the cleaned name has

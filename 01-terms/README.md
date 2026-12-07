@@ -31,6 +31,7 @@ Why does `math.sqrt(16)` print `4.0` and not `4`? Square roots are usually not w
 ## Exercise
 
 Using the `math` module, find:
+
 1. the area of a circle with radius 5 (area = π r²)
 2. the hypotenuse of a right triangle with legs 3 and 4
 

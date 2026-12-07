@@ -6,7 +6,7 @@ A small, no-fluff introduction to Python, built from my own study notes.
 
 Every lesson follows one rule: **one idea, one example, one exercise.** Read the idea, run the example, then close the example and write the exercise yourself before you look at the solution.
 
-> **Status: work in progress.** Lessons 0–4 are written. The rest are on the roadmap below.
+> All 13 lessons are written, from setup to a final project. Expect small edits as I teach from it.
 
 ## Roadmap
 
@@ -17,14 +17,14 @@ Every lesson follows one rule: **one idea, one example, one exercise.** Read the
 | 2 | [Strings: escapes, indexing, slicing, methods, f-strings](02-strings/) | ~40 min | ✅ |
 | 3 | [Numbers & math](03-numbers/) | ~25 min | ✅ |
 | 4 | [Types, conversions & truthiness](04-types/) | ~25 min | ✅ |
-| 5 | Conditionals: `if` / `elif` / `else`, comparison + logical operators | | coming soon |
-| 6 | Loops: `for`, `while`, `range()`, `break` / `continue` | | coming soon |
-| 7 | Lists & tuples | | coming soon |
-| 8 | Functions: `def`, parameters, `return`, scope | | coming soon |
-| 9 | Dictionaries & sets | | coming soon |
-| 10 | Errors: `try` / `except`, reading tracebacks | | coming soon |
-| 11 | Files & modules: `open()`, `import`, your own `.py` files | | coming soon |
-| 12 | Final project | | coming soon |
+| 5 | [Conditionals: `if` / `elif` / `else`, comparison + logical operators](05-conditionals/) | ~30 min | ✅ |
+| 6 | [Loops: `for`, `while`, `range()`, `break` / `continue`](06-loops/) | ~35 min | ✅ |
+| 7 | [Lists & tuples](07-lists-tuples/) | ~35 min | ✅ |
+| 8 | [Functions: `def`, parameters, `return`, scope](08-functions/) | ~35 min | ✅ |
+| 9 | [Dictionaries & sets](09-dicts-sets/) | ~35 min | ✅ |
+| 10 | [Errors: `try` / `except`, reading tracebacks](10-errors/) | ~30 min | ✅ |
+| 11 | [Files & modules: `open()`, `import`, your own `.py` files](11-files-modules/) | ~35 min | ✅ |
+| 12 | [Final project: a study log that saves your sessions](12-final-project/) | ~2.5 hrs | ✅ |
 
 ## Companion textbook
 
@@ -37,10 +37,10 @@ Every lesson follows one rule: **one idea, one example, one exercise.** Read the
 3. For each lesson:
    - read its `README.md`
    - run `example.py`
-   - write your answer in `exercise.py`
+   - write your answer in `exercise.py` (lessons 8 and 12 have built-in tests or milestones)
    - check it against `solution.py` only after you've tried
 
-Run any file from the VS Code terminal:
+Run any file from the VS Code terminal. For lessons 11 and 12, `cd` into the lesson folder first, because they read and write files:
 
 ```bash
 python 02-strings/example.py      # on Windows you can also use: py 02-strings/example.py

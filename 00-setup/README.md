@@ -5,6 +5,7 @@
 ## The idea
 
 To run Python you need two things:
+
 - the **Python interpreter**, the program that reads your code and runs it
 - an **editor** to write the code in
 

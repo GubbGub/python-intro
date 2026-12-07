@@ -4,3 +4,7 @@ __pycache__/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# files the lessons create when you run them
+11-files-modules/*.txt
+12-final-project/*.csv
